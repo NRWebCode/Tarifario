@@ -26,7 +26,6 @@ body {
     background-size: 40px 40px;
 }
 
-/* HEADER */
 .header {
     border-bottom: 2px solid var(--text-primary);
     background-color: var(--bg-main);
@@ -62,7 +61,6 @@ body {
     50% { opacity: 0; }
 }
 
-/* MAIN CONTENT */
 .main-content {
     max-width: 1200px;
     margin: 0 auto;
@@ -81,7 +79,6 @@ body {
     box-shadow: 8px 8px 0px var(--accent);
 }
 
-/* TABLE HEADER */
 .table-header {
     display: flex;
     background-color: var(--text-primary);
@@ -121,7 +118,6 @@ body {
     border-left-color: var(--bg-main);
 }
 
-/* COLUMNS */
 .col {
     flex: 1;
     padding: 1.5rem;
@@ -156,7 +152,6 @@ body {
     justify-content: center;
 }
 
-/* FOOTER */
 .footer {
     border-top: 2px solid var(--text-primary);
     background-color: var(--bg-main);
@@ -222,7 +217,6 @@ body {
     letter-spacing: 0.05em;
 }
 
-/* RESPONSIVE */
 @media (max-width: 768px) {
     .sys-meta {
         flex-direction: column;
